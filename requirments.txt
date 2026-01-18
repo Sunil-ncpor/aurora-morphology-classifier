@@ -1,7 +1,6 @@
-streamlit
-tensorflow
-keras
+streamlit==1.31.1
+tensorflow==2.13.0
 numpy
 pillow
 pandas
-opencv-python
+opencv-python-headless
